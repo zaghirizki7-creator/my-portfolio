@@ -51,7 +51,7 @@ with tab_home:
             "Saya menghubungkan kebutuhan bisnis dan marketing dengan analisis data.")
         st.markdown("**Keahlian:** Python · SQL · EDA · Data Visualization · "
                     "Machine Learning · Marketing")
-        st.markdown("[LinkedIn]([https://www.linkedin.com/in/julianzaghi-rizki-4439a32a2/]) · [GitHub]([https://github.com/zaghirizki7-creator]) · [Email](mailto:[zaghirizki7@gmail.com])")
+                st.markdown("[LinkedIn](https://www.linkedin.com/in/julianzaghi-rizki-4439a32a2/) · [GitHub](https://github.com/zaghirizki7-creator) · [Email](mailto:zaghirizki7@gmail.com)")
 
     col1, col2, col3 = st.columns(3)
     col1.metric("Project unggulan", "3")
@@ -65,17 +65,17 @@ with tab_home:
          "problem": "Model prediksi penyewaan sepeda bisa menurun akurasinya saat pola data berubah.",
          "approach": "Monitoring data drift dengan Evidently AI, alert otomatis 3 aturan, dan eksperimen retraining pada data 2012.",
          "impact": "MAE naik 57%–196% dari baseline 37,43. Drift fitur tidak menjelaskan penurunannya (korelasi ≈ −0,03), indikasi concept drift. Retraining menurunkan MAE rata-rata ±7%.",
-         "link": "[https://colab.research.google.com/drive/16L__1xhnUp8AEzx4W-Gj_rQJ3kUuoow0?usp=sharing]"},
+         "link": "https://colab.research.google.com/drive/16L__1xhnUp8AEzx4W-Gj_rQJ3kUuoow0?usp=sharing"},
         {"title": "Hybrid Book Recommender", "image": "recsys.png",
          "problem": "Pembaca sulit menemukan buku yang cocok dari ribuan pilihan.",
          "approach": "Gabungan content-based (TF-IDF) dan item-based collaborative filtering, alpha dituning di data validasi (terbaik 0,2).",
          "impact": "Hybrid mengungguli baseline popularitas, Precision@10 sekitar 0,33.",
-         "link": "[https://colab.research.google.com/drive/1TlLq6RST3qw0wM4QJzL9haqOpEtVQDc8?usp=sharing]"},
+         "link": "https://colab.research.google.com/drive/1TlLq6RST3qw0wM4QJzL9haqOpEtVQDc8?usp=sharing"},
         {"title": "Vehicle Detection YOLOv8", "image": "yolo.png",
          "problem": "Menghitung kendaraan dari CCTV secara manual memakan waktu.",
          "approach": "Fine-tuning YOLOv8s pada dataset kendaraan CCTV (bus, car, motorbike, truck).",
          "impact": "mAP@0.5 0,943 dan mAP@0.5:0.95 0,766 pada test set.",
-         "link": "[https://colab.research.google.com/drive/1vCu8FISmDjVGnRisuze6OhsSvedeStpK?usp=sharing]"},
+         "link": "https://colab.research.google.com/drive/1vCu8FISmDjVGnRisuze6OhsSvedeStpK?usp=sharing"},
     ]
     for col, p in zip(st.columns(3), projects):
         with col:
