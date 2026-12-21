@@ -1,10 +1,10 @@
 # My Portfolio with Streamlit
 
-Live app: [ISI]
+Live app: https://zaghi-portfolio.streamlit.app
 
 Fitur: profil, project, prediksi harga rumah, EDA, performa model.
 
-Screenshot: [ISI]
+Screenshot: ![Screenshot](assets/screenshot.png)
 
 ## Menjalankan
 
