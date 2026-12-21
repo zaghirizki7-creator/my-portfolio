@@ -51,7 +51,7 @@ with tab_home:
             "Saya menghubungkan kebutuhan bisnis dan marketing dengan analisis data.")
         st.markdown("**Keahlian:** Python · SQL · EDA · Data Visualization · "
                     "Machine Learning · Marketing")
-                st.markdown("[LinkedIn](https://www.linkedin.com/in/julianzaghi-rizki-4439a32a2/) · [GitHub](https://github.com/zaghirizki7-creator) · [Email](mailto:zaghirizki7@gmail.com)")
+        st.markdown("[LinkedIn](https://www.linkedin.com/in/julianzaghi-rizki-4439a32a2/) · [GitHub](https://github.com/zaghirizki7-creator) · [Email](mailto:zaghirizki7@gmail.com)")
 
     col1, col2, col3 = st.columns(3)
     col1.metric("Project unggulan", "3")
